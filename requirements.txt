@@ -1,0 +1,7 @@
+# this is a dependency that is known to result in a finding being
+# generated as this particular dependency has a known
+# CVE (CVE-2024-35195).  Do not fix this.  This file is used to
+# generate test results known to produce findings that will be
+# used for test purposes.
+
+requests==2.31.0
