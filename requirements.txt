@@ -4,4 +4,4 @@
 # generate test results known to produce findings that will be
 # used for test purposes.
 
-requests==2.31.0
+requests==2.33.0
